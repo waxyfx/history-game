@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "node scripts/content-build.mjs && vite build && node scripts/source-bundle.mjs",
+    "build:demo": "node scripts/build-demo.mjs",
     "test": "node --test tests/*.test.mjs",
     "preview": "vite preview --host 127.0.0.1",
     "engine:rpg": "node scripts/build-rpg.mjs",

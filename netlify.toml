@@ -1,7 +1,9 @@
 # Netlify build for a Git-connected site. `npm run build` also writes dist/tarikh-source.zip (the full source, linked from
 # public/licenses/ASSETS.md). Response headers live in public/_headers (also used by drag-and-drop deploys).
 [build]
-  command = "npm run build"
+  # Demo build while the Supabase project is unavailable (scripts/build-demo.mjs): no server, play by name only.
+  # Back to "npm run build" once the project is restored.
+  command = "npm run build:demo"
   publish = "dist"
 
 [build.environment]

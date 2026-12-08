@@ -75,7 +75,7 @@ export async function requireAccount(db, ui) {
     const busy = on => ui.root().querySelectorAll('#acc button').forEach(b => { b.disabled = on; });
     if (!db) {
       ui.show(`<div id="acc"><div class="eyebrow">${T('ЖЕКЕ КАБИНЕТ', 'ЛИЧНЫЙ КАБИНЕТ')}</div><h2>${T('Ойыншы аты', 'Имя игрока')}</h2>
-        <p>${T('Сервер әлі бапталмаған, сондықтан онлайн-аккаунт жасау мүмкін емес. Атыңды жаз — ол осы құрылғыда сақталады, келесі жолы қайта сұралмайды.', 'Сервер ещё не настроен, поэтому онлайн-аккаунт создать нельзя. Напиши своё имя — оно сохранится на этом устройстве, и в следующий раз его не спросят.')}</p>
+        <p>${T('Тіркелусіз ойна: атыңды жаз — ол және ойын барысы осы браузерде сақталады, келесі жолы қайта сұралмайды.', 'Играй без регистрации: напиши своё имя — оно и прогресс сохранятся в этом браузере, в следующий раз их не спросят.')}</p>
         ${field('acc-name', T('Атың', 'Твоё имя'), 'text', 'maxlength="40" autocomplete="nickname"')}
         <div id="acc-error" role="alert" class="muted"></div>
         <div class="actions"><button class="primary" id="acc-local">${T('Ойынға кіру', 'Войти в игру')}</button><button class="outline" id="acc-cancel">${T('Жабу', 'Закрыть')}</button></div></div>`);
